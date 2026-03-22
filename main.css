@@ -1,0 +1,34 @@
+.container{
+    margin: 10px auto;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: beige;
+    border: 1px solid red;
+    transition: all 0.5s;
+}
+.box-2{
+    width: 49%;
+    background-color: lightgreen;
+}
+.box-3{
+    width: 32%;
+    background-color: lightseagreen;
+}
+.box-1{
+    width: 99%;
+    background-color: lightskyblue;
+}
+.box:hover{
+    background-color: blue;
+    text-align: center;
+    font-size: weight;
+}
+.box:active{
+    transform: all 1s;
+    color: black;
+}
